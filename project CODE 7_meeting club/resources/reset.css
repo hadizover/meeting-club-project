@@ -1,0 +1,38 @@
+html {
+    font-size: 62.5%; /* This makes 1rem = 10px */
+}
+/* A universal reset that targets every element on the page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* This is very important for predictable sizing! */
+}
+
+/* Reset specific elements */
+body {
+  line-height: 1.5; /* A good default line height for readability */
+  -webkit-font-smoothing: antialiased; /* Improves font rendering on some browsers */
+}
+
+/* Make images responsive by default */
+img, picture, video, canvas, svg {
+  display: block; /* Removes weird spacing under images */
+  max-width: 100%; /* Makes sure they don't go outside their containers */
+}
+
+/* Remove default link styles */
+a {
+  text-decoration: none;
+  color: inherit; /* Inherits the color from the parent element */
+}
+
+/* Reset heading margins */
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit; /* Inherits font size from the body */
+  font-weight: inherit; /* Inherits font weight */
+}
+
+/* Reset list styles */
+ul, ol {
+  list-style: none;
+}
